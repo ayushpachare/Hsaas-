@@ -1,0 +1,129 @@
+a {
+    transition: transform 0.1s, box-shadow 0.1s;
+}
+a:active {
+    transform: scale(0.95);
+    /* box-shadow: 0 3px 4px #e6e6e6 inset; */
+     background-color: rgb(13, 13, 246);
+}
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+.header-service{
+    background-color: #0306bbd3;
+    color: white;
+    height: 5.5rem;
+    display: flex;
+    justify-content: center;
+    align-items:end;
+    font-size: 4.5rem;
+}
+
+#btnLogo{
+    background-color: transparent;
+    height: 5.5rem;
+    font-size: 4.5rem;
+}
+
+.header-service p{
+    cursor: pointer;
+}
+
+.body-container{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 80vh;
+    width: 100%;
+}
+
+.img-container{
+    height: 1rem;
+}
+
+.main-div{
+    max-width: 1200px;
+    margin-top: -7rem;
+}
+
+.main-div h3{
+    font-size: 2rem;
+    margin-top: 1rem;
+}
+
+.main-div p {
+    font-size: 1.2rem;
+    margin-top: 2rem;
+}
+
+.main-div ul {
+    font-size: 1.2rem;
+    margin-top: 2rem;
+    list-style-type: decimal;
+}
+
+.main-div li{
+    margin: .5rem;
+}
+
+a{
+    background-color: rgb(58, 58, 244);
+    color: aliceblue;
+    padding: 0.3rem 0.5rem ;
+    font-size: 1.2rem;
+    border-radius: .3rem;
+    border: none;
+    text-decoration: none;
+}
+
+.btnAni{
+    margin-top: 2rem;
+    display: inline-block;
+    cursor:pointer;
+}
+
+footer{
+    background-color: rgb(6, 6, 113);
+    color: aliceblue;
+    text-align: center;
+    position: relative;
+    bottom: 0;
+    height:4.2rem;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+@media screen and (max-width : 528px) {
+    #btnLogo{
+        font-size: 2rem;
+        height: 3rem;
+    }
+    .header-service{
+        height: 3rem;
+        display: flex;
+        justify-content: center;
+        align-items:baseline;
+    }
+    .main-div h3{
+        margin-top: 6rem;
+        font-size:1.5rem;
+        padding: 0rem 1rem;
+    }
+    .main-div p ,li{
+        font-size: 1rem;
+    }
+    .btnAni{
+        font-size: .9rem;
+        padding: .3rem .4rem .3rem .4rem;
+    }
+    footer{
+        height: 6.6rem;
+    }
+    footer p{
+        font-size: .8rem;
+    }
+}
